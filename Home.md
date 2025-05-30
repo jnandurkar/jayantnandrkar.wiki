@@ -29,12 +29,27 @@
   <h2>Professional Experience</h2>
 
   <h3>Zycus, India – Principal Product Development Manager</h3>
-  <p><em>Feb 2022 – Present</em></p>
+  <p><em>Feb 2022 – Feb 2025</em></p>
   <ul>
-    <li>Architected ESG platform using Spring Boot, ReactJS, AWS, GraphQL</li>
-    <li>Integrated AWS Glue, S3, Superset, Keycloak, OpenChat AI</li>
-    <li>Led performance testing and optimization initiatives</li>
-  </ul>
+    <li>Responsible for design and architect scalable and robust java base solution, considering performance, security and maintainability.</li>
+<li>Cross functional collaboration and refine product requirements, ensure technical feasibility.</li>
+<li>Ensure the development teams are practicing the core Agile principles of planning, teamwork, prioritization, team accountability, and visibility.</li>
+<li>Design and develop responsive user interfaces using ReactJS, JavaScript, HTML, and CSS.</li>
+<li>Build reusable, modular, and responsive UI components using ReactJs and libraries like Redux, React Router, and other state management tools.</li>
+<li>Implement unit testing and end-to-end testing for the front-end code using tools Enzyme.</li>
+<li>Optimize web application performance by applying techniques like code-splitting, lazy loading, memoization, and minimizing re-renders.</li>
+<li>Developed REST APIs and microservices using Java, Spring Boot, and GraphQL, applying design patterns and algorithms for scalable solutions.</li>
+<li>Third party integration like aws glue, AWS s3, OpenChat AI,Keycloak, Superset, Formio.</li>
+<li>Designed MongoDB data models for new requirements.</li>
+<li>Build ETL Data pipelines using Apache SeaTunnel and AWS Glue for efficient data processing.</li>
+<li>Package applications into Docker containers, build and push images to AWS ECR.</li>
+<li>Develop test driven code by writing unit, integration and end-to-end test cases using technologies JUnit, Mockito, PowerMock.</li>
+<li>Conduct regular code reviews, providing constructive feedback and raising concerns to ensure code quality and adherence to best practices.</li>
+<li>Facilitated performance, load, and security testing for the product prior to each version release, and addressed any identified issues to ensure a stable and secure launch.</li>
+<li>Implemented MultiThreads to handle high-concurrency workloads efficiently, enhancing application scalability and reducing resource contention.</li>
+<li>Designed and implemented reactive REST APIs leveraging Mono and Flux for efficient stream processing.</li>
+<li>Design Gen-AI copilot solution for Product, using Azure OpenAI Service, Cognitive Services, and Machine Learning service.</li>
+</ul>
 
   <h3>Whirlpool Asia LLP, Pune – Java Lead</h3>
   <p><em>Mar 2016 – Jan 2022</em></p>
